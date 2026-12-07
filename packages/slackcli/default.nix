@@ -6,16 +6,16 @@
 }:
 buildGoModule (finalAttrs: {
   pname = "slack-cli";
-  version = "4.14.0";
+  version = "4.15.0";
 
   src = fetchFromGitHub {
     owner = "slackapi";
     repo = "slack-cli";
     rev = "v${finalAttrs.version}";
-    hash = "sha256-4f+Q5YOQlXrdXfdPXyEngCpFOqIE+luXJdvSDe+82hk=";
+    hash = "sha256-IcOBi5cbN7cZ3wZchzlRvvVdn8zU0Kmxft9T+yUbp50=";
   };
 
-  vendorHash = "sha256-tJdVdVfcK8f3SUV74t17xs6Gi39qbaj4rFTh8TXZrt4=";
+  vendorHash = "sha256-QRMU/zJo17wND0m/DsojGtcw2T/LndCZrvCy0ZbFFlA=";
 
   subPackages = [ "." ];
 
