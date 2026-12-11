@@ -3,12 +3,14 @@ _metadata:
   minor_version: 1
 display_information:
   name: MsgVault
-  description: Archive public Slack channels in MsgVault
+  description: Archive Slack channels in MsgVault
 oauth_config:
   scopes:
     user:
-      - channels:read
       - channels:history
+      - channels:read
+      - groups:history
+      - groups:read
       - users:read
       - users:read.email
 settings:
