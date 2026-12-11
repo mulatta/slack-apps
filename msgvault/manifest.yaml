@@ -1,0 +1,17 @@
+_metadata:
+  major_version: 1
+  minor_version: 1
+display_information:
+  name: MsgVault
+  description: Archive public Slack channels in MsgVault
+oauth_config:
+  scopes:
+    user:
+      - channels:read
+      - channels:history
+      - users:read
+      - users:read.email
+settings:
+  org_deploy_enabled: false
+  socket_mode_enabled: false
+  token_rotation_enabled: false
